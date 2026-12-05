@@ -1,0 +1,23 @@
+
+media-gallery/
+│
+├── index.html
+│
+├── css/
+│   └── style.css
+│
+├── js/
+│   └── script.js
+│
+└── assets/
+    ├── images/
+    │   ├── image1.jpg
+    │   ├── image2.jpg
+    │   ├── image3.jpg
+    │   ├── image4.jpg
+    │   └── image5.jpg
+    │
+    └── videos/
+        ├── video1.mp4
+        ├── video2.mp4
+        └── video3.mp4

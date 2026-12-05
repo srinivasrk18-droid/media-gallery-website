@@ -1,0 +1,107 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Media Gallery</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+    <h1>My Media Gallery</h1>
+    <p>Explore our images and videos</p>
+</header>
+
+<!-- Image Carousel -->
+<section class="gallery-section">
+
+    <h2>Image Gallery</h2>
+
+    <div class="carousel">
+
+        <button class="nav-btn" onclick="moveSlide(-1)">
+            &#10094;
+        </button>
+
+        <div class="carousel-container">
+            <div class="carousel-track" id="carouselTrack">
+
+                <div class="slide">
+                    <img src="assets/images/image1.jpg" alt="Image 1">
+                </div>
+
+                <div class="slide">
+                    <img src="assets/images/image2.jpg" alt="Image 2">
+                </div>
+
+                <div class="slide">
+                    <img src="assets/images/image3.jpg" alt="Image 3">
+                </div>
+
+                <div class="slide">
+                    <img src="assets/images/image4.jpg" alt="Image 4">
+                </div>
+
+                <div class="slide">
+                    <img src="assets/images/image5.jpg" alt="Image 5">
+                </div>
+
+            </div>
+        </div>
+
+        <button class="nav-btn" onclick="moveSlide(1)">
+            &#10095;
+        </button>
+
+    </div>
+
+</section>
+
+
+<!-- Video Gallery -->
+<section class="video-section">
+
+    <h2>Video Gallery</h2>
+
+    <div class="video-grid">
+
+        <div class="video-card">
+            <video controls poster="assets/images/image1.jpg">
+                <source src="assets/videos/video1.mp4" type="video/mp4">
+                Your browser does not support video.
+            </video>
+            <h3>Video 1</h3>
+        </div>
+
+        <div class="video-card">
+            <video controls poster="assets/images/image2.jpg">
+                <source src="assets/videos/video2.mp4" type="video/mp4">
+                Your browser does not support video.
+            </video>
+            <h3>Video 2</h3>
+        </div>
+
+        <div class="video-card">
+            <video controls poster="assets/images/image3.jpg">
+                <source src="assets/videos/video3.mp4" type="video/mp4">
+                Your browser does not support video.
+            </video>
+            <h3>Video 3</h3>
+        </div>
+
+    </div>
+
+</section>
+
+<footer>
+    <p>© 2026 My Media Gallery</p>
+</footer>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>
